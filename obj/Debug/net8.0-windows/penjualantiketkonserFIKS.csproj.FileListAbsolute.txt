@@ -1,0 +1,16 @@
+C:\Users\ACER\source\repos\penjualantiketkonserFIKS\bin\Debug\net8.0-windows\penjualantiketkonserFIKS.exe
+C:\Users\ACER\source\repos\penjualantiketkonserFIKS\bin\Debug\net8.0-windows\penjualantiketkonserFIKS.deps.json
+C:\Users\ACER\source\repos\penjualantiketkonserFIKS\bin\Debug\net8.0-windows\penjualantiketkonserFIKS.runtimeconfig.json
+C:\Users\ACER\source\repos\penjualantiketkonserFIKS\bin\Debug\net8.0-windows\penjualantiketkonserFIKS.dll
+C:\Users\ACER\source\repos\penjualantiketkonserFIKS\bin\Debug\net8.0-windows\penjualantiketkonserFIKS.pdb
+C:\Users\ACER\source\repos\penjualantiketkonserFIKS\obj\Debug\net8.0-windows\penjualantiketkonserFIKS.Form1.resources
+C:\Users\ACER\source\repos\penjualantiketkonserFIKS\obj\Debug\net8.0-windows\penjualantiketkonserFIKS.csproj.GenerateResource.cache
+C:\Users\ACER\source\repos\penjualantiketkonserFIKS\obj\Debug\net8.0-windows\penjualantiketkonserFIKS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\source\repos\penjualantiketkonserFIKS\obj\Debug\net8.0-windows\penjualantiketkonserFIKS.AssemblyInfoInputs.cache
+C:\Users\ACER\source\repos\penjualantiketkonserFIKS\obj\Debug\net8.0-windows\penjualantiketkonserFIKS.AssemblyInfo.cs
+C:\Users\ACER\source\repos\penjualantiketkonserFIKS\obj\Debug\net8.0-windows\penjualantiketkonserFIKS.csproj.CoreCompileInputs.cache
+C:\Users\ACER\source\repos\penjualantiketkonserFIKS\obj\Debug\net8.0-windows\penjualantiketkonserFIKS.dll
+C:\Users\ACER\source\repos\penjualantiketkonserFIKS\obj\Debug\net8.0-windows\refint\penjualantiketkonserFIKS.dll
+C:\Users\ACER\source\repos\penjualantiketkonserFIKS\obj\Debug\net8.0-windows\penjualantiketkonserFIKS.pdb
+C:\Users\ACER\source\repos\penjualantiketkonserFIKS\obj\Debug\net8.0-windows\penjualantiketkonserFIKS.genruntimeconfig.cache
+C:\Users\ACER\source\repos\penjualantiketkonserFIKS\obj\Debug\net8.0-windows\ref\penjualantiketkonserFIKS.dll
